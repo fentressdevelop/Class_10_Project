@@ -74,3 +74,9 @@ for(let i = 0; i < 10; i++){
     };
     console.log(i);
 };
+
+function gitFunction(){
+    console.log("New Branch or change")
+        
+}
+gitFunction();
